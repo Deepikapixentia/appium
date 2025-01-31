@@ -1,0 +1,23 @@
+[
+	{"country":"Austria",
+	"name":"Praveen",
+	"gender":"Male",
+	"toastMessageInFormPage":"Please enter your name",
+	"lastCountry":"Zimbabwe",
+	"toastMessageInProductCataloguePage":"Please add some product at first",
+	"productName":"Jordan Lift Off",
+	"ExplicitTime":"10",
+	"ThreadSleep":"5000"
+}
+,
+	{"country":"India",
+	"name":"Reyaz",
+	"gender":"Male",
+	"toastMessageInFormPage":"Please enter your name",
+	"lastCountry":"Zimbabwe",
+	"toastMessageInProductCataloguePage":"Please add some product at first",
+	"productName":"Jordan Lift Off",
+	"ExplicitTime":"10",
+	"ThreadSleep":"5000"
+}
+]
